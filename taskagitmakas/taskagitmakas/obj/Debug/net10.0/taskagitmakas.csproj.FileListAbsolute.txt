@@ -1,0 +1,16 @@
+C:\Users\Admin\source\repos\taskagitmakas\taskagitmakas\bin\Debug\net10.0\taskagitmakas.exe
+C:\Users\Admin\source\repos\taskagitmakas\taskagitmakas\bin\Debug\net10.0\taskagitmakas.deps.json
+C:\Users\Admin\source\repos\taskagitmakas\taskagitmakas\bin\Debug\net10.0\taskagitmakas.runtimeconfig.json
+C:\Users\Admin\source\repos\taskagitmakas\taskagitmakas\bin\Debug\net10.0\taskagitmakas.runtimeconfig.dev.json
+C:\Users\Admin\source\repos\taskagitmakas\taskagitmakas\bin\Debug\net10.0\taskagitmakas.dll
+C:\Users\Admin\source\repos\taskagitmakas\taskagitmakas\bin\Debug\net10.0\taskagitmakas.pdb
+C:\Users\Admin\source\repos\taskagitmakas\taskagitmakas\obj\Debug\net10.0\taskagitmakas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\taskagitmakas\taskagitmakas\obj\Debug\net10.0\taskagitmakas.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\taskagitmakas\taskagitmakas\obj\Debug\net10.0\taskagitmakas.AssemblyInfo.cs
+C:\Users\Admin\source\repos\taskagitmakas\taskagitmakas\obj\Debug\net10.0\taskagitmakas.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\taskagitmakas\taskagitmakas\obj\Debug\net10.0\taskagitmakas.dll
+C:\Users\Admin\source\repos\taskagitmakas\taskagitmakas\obj\Debug\net10.0\refint\taskagitmakas.dll
+C:\Users\Admin\source\repos\taskagitmakas\taskagitmakas\obj\Debug\net10.0\taskagitmakas.pdb
+C:\Users\Admin\source\repos\taskagitmakas\taskagitmakas\obj\Debug\net10.0\taskagitmakas.genruntimeconfig.cache
+C:\Users\Admin\source\repos\taskagitmakas\taskagitmakas\obj\Debug\net10.0\ref\taskagitmakas.dll
+C:\Users\Admin\source\repos\taskagitmakas\taskagitmakas\obj\Debug\net10.0\taskagit.745B9072.Up2Date
